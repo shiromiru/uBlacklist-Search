@@ -424,3 +424,6 @@
 *://*.tsuku2.jp/*
 *://*.tsuku2.co.jp/*
 *://quiz.theliven.com/*
+
+*://*.ublockorigin.com/*
+*://*.ublockorigin.com/*
